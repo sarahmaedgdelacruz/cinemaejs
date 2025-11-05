@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>🎭 Theaters</title>
+  <link rel="stylesheet" href="/stylesheets/style.css">
+</head>
+<body>
+  <h1>🎥 Theater Locations</h1>
+  <main class="gallery">
+    <% theaters.forEach(theater => { %>
+      <div class="movie">
+        <img src="<%= theater.img %>" alt="<%= theater.name %>">
+        <h3><%= theater.name %></h3>
+        <p class="address"><%= theater.address %></p>
+      </div>
+    <% }) %>
+  </main>
+</body>
+</html>

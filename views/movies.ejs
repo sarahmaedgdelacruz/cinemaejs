@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>🎬 Movies</title>
+  <link rel="stylesheet" href="/stylesheets/style.css">
+</head>
+<body>
+  <h1>🎥 Cinema Collection</h1>
+  <main class="gallery">
+    <% movies.forEach(movie => { %>
+      <div class="movie">
+        <img src="<%= movie.img %>" alt="<%= movie.title %>">
+        <h3><%= movie.title %></h3>
+      </div>
+    <% }) %>
+  </main>
+</body>
+</html>

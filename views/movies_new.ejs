@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Add New Movie</title>
+  <link rel="stylesheet" href="/stylesheets/style.css">
+</head>
+<body>
+  <h1>Add a New Movie</h1>
+  <form action="/submit" method="POST" class="movie-form">
+    <label for="title">🎞️ Movie Title</label>
+    <input type="text" id="title" name="title" required>
+
+    <label for="genre">🎭 Genre</label>
+    <input type="text" id="genre" name="genre">
+
+    <label for="director">🎬 Director</label>
+    <input type="text" id="director" name="director">
+
+    <label for="year">📅 Release Year</label>
+    <input type="number" id="year" name="year">
+
+    <label for="description">📝 Description</label>
+    <textarea id="description" name="description"></textarea>
+
+    <button type="submit">Submit</button>
+  </form>
+</body>
+</html>

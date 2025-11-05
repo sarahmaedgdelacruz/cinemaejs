@@ -152,24 +152,25 @@ body {
 }
 
 /* theaters.html */
-
 .gallery {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 30px;
-  padding: 40px;
-  justify-items: center;
+  display: flex;              
+  flex-wrap: nowrap;          
+  gap: 20px;                  
+  padding: 20px;
+  overflow-x: auto;           
+  justify-content: flex-start;
 }
 
 
 .movie {
+  flex: 0 0 auto;             
   background: var(--card);
   border-radius: 10px;
   overflow: hidden;
   text-align: center;
   transition: transform 0.25s ease, box-shadow 0.25s ease;
   cursor: pointer;
-  width: 230px;
+  width: 200px;               
 }
 
 .movie img {
@@ -180,8 +181,8 @@ body {
 }
 
 .movie h3 {
-  margin: 10px 0 6px;
-  font-size: 1.1rem;
+  margin: 10px 0;
+  font-size: 1rem;
   color: var(--text);
 }
 
@@ -191,6 +192,12 @@ body {
   margin-bottom: 14px;
   line-height: 1.4;
 }
+
+.movie:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 25px rgba(255, 204, 255, 0.25);
+}
+
 
 /* 404 page helper */
 .notfound {

@@ -1,5 +1,6 @@
 {
   "dependencies": {
+    "ejs": "^3.1.10",
     "express": "^5.1.0"
   },
   "name": "cinema",
@@ -7,9 +8,18 @@
   "description": "",
   "main": "app.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
   },
   "keywords": [],
   "author": "",
-  "license": "ISC"
+  "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sarahmaedgdelacruz/cinemanafixed.git"
+  },
+  "bugs": {
+    "url": "https://github.com/sarahmaedgdelacruz/cinemanafixed/issues"
+  },
+  "homepage": "https://github.com/sarahmaedgdelacruz/cinemanafixed#readme"
 }
